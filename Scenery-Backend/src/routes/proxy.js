@@ -44,12 +44,17 @@ router.all("/ai/*path", async (req, res) => {
   }
 });
 
+
 /* IPInfo proxy */
 router.get("/ipinfo", async (req, res) => {
   try {
+    const clientIP =
+      req.headers["x-forwarded-for"]?.split(",")[0]?.trim() ||
+      req.ip;
+
     const response = await client({
       method: "GET",
-      url: "https://ipinfo.io/json",
+      url: `https://ipinfo.io/${clientIP}/json`,
       headers: {
         Authorization: `Bearer ${process.env.IPINFO_AUTH_TOKEN}`,
         Accept: "application/json",

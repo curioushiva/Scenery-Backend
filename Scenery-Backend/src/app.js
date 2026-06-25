@@ -1,5 +1,4 @@
 import "./config/env.js";
-console.log(process.env.FRONTEND_URL);
 import express from "express";
 import cors from "cors";
 import helmet from "helmet";
@@ -8,6 +7,7 @@ import rateLimit from "express-rate-limit";
 import proxyRouter from "./routes/proxy.js";
 
 const app = express();
+app.set("trust proxy", true);
 
 /* Security headers */
 app.use(
