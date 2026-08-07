@@ -17,9 +17,10 @@ app.use(
 );
 
 /* Allow frontend requests */
+/* Trailing slashes never appear in the browser's Origin header, so strip them */
 app.use(
   cors({
-    origin: process.env.FRONTEND_URL,
+    origin: process.env.FRONTEND_URL?.replace(/\/+$/, ""),
   })
 );
 
