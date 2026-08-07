@@ -39,8 +39,8 @@ Scenery Backend is a lightweight Express.js proxy built for the Scenery platform
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/curioushiva/Scenery-Backend.git
-cd Scenery-Backend
+git clone https://github.com/curioushiva/scenery-backend.git
+cd scenery-backend
 ```
 
 2. **Install dependencies**
@@ -136,7 +136,7 @@ VITE_IPINFO_API_BASE_URL=https://your-backend.onrender.com/api/scenery/ipinfo
 
 Scenery Backend is designed specifically for the Scenery frontend application.
 
-- **[Scenery App](https://github.com/curioushiva/Scenery-App)**
+- **[Scenery App](https://github.com/curioushiva/scenery-app)**
 
 <hr style="height:3px; border:none; background-color:#3D444D;">
 
